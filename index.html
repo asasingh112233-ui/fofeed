@@ -76,7 +76,7 @@ header,section,footer .qwrap{animation:rise .5s cubic-bezier(.2,.7,.3,1) both}
   .mobile-nav a:hover{background:var(--muted);color:var(--foreground)}
   .mobile-nav.open{display:flex}
 }
-@media(min-width:768px){.menu-btn{display:none}}
+@media(min-width:768px){.menu-btn{display:none}.mobile-nav{display:none}}
 
 .status-pill{position:fixed;bottom:max(18px,env(safe-area-inset-bottom));right:18px;z-index:55;
   display:inline-flex;align-items:center;gap:8px;padding:9px 16px;border-radius:999px;
@@ -118,7 +118,7 @@ section{padding-top:30px}
 .rows{margin-top:12px;display:flex;flex-direction:column}
 .row{display:block;padding:15px 0;border-bottom:1px dashed var(--border);position:relative}
 .rows .row:last-child{border-bottom:0}
-.row .kick{display:flex;align-items:center;gap:8px;font-family:var(--mono);font-size:10px;
+.row .kick{display:flex;align-items:center;gap:8px;font-family:var(--mono);font-size:11px;
   letter-spacing:.12em;text-transform:uppercase;color:var(--dim);margin-bottom:6px;flex-wrap:wrap}
 .row .kick .src{color:var(--muted-fg)}
 .row h3{font-size:16px;font-weight:600;letter-spacing:-.01em;line-height:1.4;display:flex;align-items:baseline;gap:9px}
@@ -126,7 +126,7 @@ section{padding-top:30px}
 .row:hover h3{color:var(--primary)}
 .row:hover h3 .arr{color:var(--primary);transform:translate(2px,-2px)}
 .row .why{margin-top:6px;color:var(--muted-fg);font-size:13.5px;line-height:1.6;max-width:600px}
-.row .meta{margin-top:7px;font-family:var(--mono);font-size:10.5px;color:var(--dim);letter-spacing:.03em}
+.row .meta{margin-top:7px;font-family:var(--mono);font-size:11px;color:var(--dim);letter-spacing:.03em}
 .badge{display:inline-flex;align-items:center;gap:4px;padding:2px 9px;border-radius:999px;
   font-size:9.5px;font-family:var(--mono);letter-spacing:.08em;text-transform:uppercase;font-weight:500}
 .badge.gold{background:color-mix(in oklab,var(--yellow) 28%,transparent);color:color-mix(in oklab,var(--yellow) 55%,#7a5a00)}
@@ -149,7 +149,7 @@ section{padding-top:30px}
 .cell h4{margin-top:6px;font-size:14.5px;font-weight:600;letter-spacing:-.01em;line-height:1.4}
 .cell .t{margin-top:4px;font-family:var(--mono);font-size:10.5px;color:var(--muted-fg)}
 .cell .w{margin-top:8px;color:var(--muted-fg);font-size:12.5px;line-height:1.55}
-.cell .chip{display:inline-block;margin-top:9px;padding:2px 9px;border-radius:999px;border:1px solid var(--border);
+.cell .chip{display:inline-block;margin-top:10px;padding:3px 12px;border-radius:999px;border:1px solid var(--border);
   font-family:var(--mono);font-size:10px;color:var(--muted-fg)}
 
 .nums{margin-top:14px;display:flex;flex-direction:column}
@@ -168,7 +168,7 @@ section{padding-top:30px}
 .item h3 .arr{flex:none;color:var(--dim);font-size:13px;transition:transform .18s,color .18s}
 .item:hover h3{color:var(--primary)}
 .item:hover h3 .arr{color:var(--primary);transform:translate(2px,-2px)}
-.item .dom{margin-top:3px;font-family:var(--mono);font-size:11px;color:var(--dim)}
+.item .dom{margin-top:3px;font-family:var(--mono);font-size:11px;color:var(--muted-fg)}
 .item .why{margin-top:5px;color:var(--muted-fg);font-size:13px;line-height:1.55}
 .day{display:block;padding:12px 0;border-bottom:1px dashed var(--border)}
 .days .day:last-child{border-bottom:0}
