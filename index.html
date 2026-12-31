@@ -476,8 +476,9 @@ footer{margin-top:0;border-top:1px dashed var(--border);padding-top:44px;text-al
 (function(){
   var d=new Date();
   try{
+    var ist=new Date(d.getTime()+(d.getTimezoneOffset()+330)*60000);
     var epoch=new Date(2026,11,20);
-    var days=Math.max(1,Math.floor((new Date(d.getFullYear(),d.getMonth(),d.getDate())-epoch)/86400000)+1);
+    var days=Math.max(1,Math.floor((new Date(ist.getFullYear(),ist.getMonth(),ist.getDate())-epoch)/86400000)+1);
     document.getElementById("days").textContent=days;
     document.getElementById("days2").textContent=days;
   }catch(e){}
